@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yonas 👋
 
-<!--
-**yonas861/yonas861** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Passionate Computer Science student at Aksum University. Strong performer in programming and troubleshooting, with a vision to innovate globally through software and cybersecurity. I enjoy building projects that combine precision, reproducibility, and creativity.
 
-Here are some ideas to get you started:
+## 💻 Skills
+- C++ (Data Structures, Algorithms, Memory Management)
+- Problem-solving & debugging
+- Documentation & reproducibility
+- Academic project management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- [Scientific Calculator (C++)](https://github.com/yonas861/scientific-calculator-cpp) – Console-based calculator with advanced math functions.
+- [Playlist Manager](https://github.com/yonas861/playlist-manager-cpp) – Linked list project for managing music playlists.
+- [Student Records System](https://github.com/yonas861/student-records-management) – Menu-driven system for handling student data.
+
+## 🌍 Vision & Future Plans
+- Build a versatile portfolio of technical projects.
+- Contribute to open-source software communities.
+- Advance into cybersecurity and software innovation.
+- Empower communities through digital solutions.
+- Pursue global opportunities in education and technology.
