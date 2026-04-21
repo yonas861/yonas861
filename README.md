@@ -5,6 +5,7 @@ Passionate Computer Science student at Aksum University. Strong performer in pro
 
 ## 💻 Skills
 - C++ (Data Structures, Algorithms, Memory Management)
+- Python (Interactive scripts, quizzes, games)
 - Problem-solving & debugging
 - Documentation & reproducibility
 - Academic project management
@@ -13,6 +14,9 @@ Passionate Computer Science student at Aksum University. Strong performer in pro
 - [Scientific Calculator (C++)](https://github.com/yonas861/scientific-calculator-cpp) – Console-based calculator with advanced math functions.
 - [Playlist Manager](https://github.com/yonas861/playlist-manager-cpp) – Linked list project for managing music playlists.
 - [Student Records System](https://github.com/yonas861/student-records-management) – Menu-driven system for handling student data.
+-  [Interactive Computer Quiz Game (Python)](https://github.com/yonas861/interactive-computer-quiz-game) – Contains two beginner-friendly Python scripts:
+  - `choose-quiz.py`: A multiple-choice quiz covering computer fundamentals.
+  - `computer-quiz.py`: An interactive game with open-ended and True/False questions.
 
 ## 🌍 Vision & Future Plans
 - Build a versatile portfolio of technical projects.
